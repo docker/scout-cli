@@ -6,6 +6,7 @@ permissions:
   contents: read
   actions: read
   security-events: write
+  id-token: write
 jobs:
   octoguard:
     uses: docker/octoguard/.github/workflows/octoguard.yml@v1.2.14
@@ -13,4 +14,5 @@ jobs:
       contents: read
       actions: read
       security-events: write
+      id-token: write
     secrets: inherit
